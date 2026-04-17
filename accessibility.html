@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="AccessShop Accessibility Statement - Our commitment to making e-commerce accessible for everyone">
+    <title>Accessibility Statement - AccessShop</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div class="accessibility-panel" role="region" aria-label="Accessibility Controls">
+        <button id="toggle-contrast" class="control-btn" aria-label="Toggle high contrast mode">
+            <span aria-hidden="true">🌓</span> High Contrast
+        </button>
+        <button id="increase-font" class="control-btn" aria-label="Increase font size">
+            <span aria-hidden="true">A+</span> Larger Text
+        </button>
+        <button id="decrease-font" class="control-btn" aria-label="Decrease font size">
+            <span aria-hidden="true">A-</span> Smaller Text
+        </button>
+        <button id="toggle-audio" class="control-btn" aria-label="Toggle audio feedback">
+            <span aria-hidden="true">🔊</span> Audio Feedback
+        </button>
+        <button id="read-page" class="control-btn" aria-label="Read page content aloud">
+            <span aria-hidden="true">📢</span> Read Page
+        </button>
+    </div>
+
+    <div id="announcements" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <header role="banner">
+        <nav role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <h1 class="logo">
+                    <a href="index.html" aria-label="AccessShop Home">AccessShop</a>
+                </h1>
+                <ul class="nav-menu" role="menubar">
+                    <li role="none">
+                        <a href="index.html" role="menuitem" class="nav-link">
+                            <span aria-hidden="true">🏠</span> Home
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a href="products.html" role="menuitem" class="nav-link">
+                            <span aria-hidden="true">🛍️</span> Products
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a href="cart.html" role="menuitem" class="nav-link">
+                            <span aria-hidden="true">🛒</span> Cart <span id="cart-count" class="badge">0</span>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a href="account.html" role="menuitem" class="nav-link">
+                            <span aria-hidden="true">👤</span> Account
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <section class="accessibility-statement" aria-labelledby="statement-heading">
+            <h2 id="statement-heading">Accessibility Statement</h2>
+            <div class="statement-content">
+                <p>
+                    <strong>AccessShop</strong> is committed to ensuring digital accessibility for people with
+                    disabilities. We are continually improving the user experience for everyone and applying the
+                    relevant accessibility standards.
+                </p>
+
+                <h3>Conformance Status</h3>
+                <p>
+                    The Web Content Accessibility Guidelines (WCAG) defines requirements for designers and developers to
+                    improve accessibility for people with disabilities. It defines three levels of conformance: Level A,
+                    Level AA, and Level AAA. <strong>AccessShop is fully conformant with WCAG 2.1 level AA.</strong>
+                </p>
+
+                <h3>Feedback</h3>
+                <p>
+                    We welcome your feedback on the accessibility of AccessShop. Please let us know if you encounter
+                    accessibility barriers:
+                </p>
+                <ul>
+                    <li>Phone: <a href="tel:+18005551234">1-800-555-1234</a></li>
+                    <li>E-mail: <a href="mailto:accessibility@accessshop.com">accessibility@accessshop.com</a></li>
+                    <li>Postal address: 123 Accessibility Way, Inclusion City, 12345</li>
+                </ul>
+                <p>We try to respond to feedback within 2 business days.</p>
+
+                <h3>Compatibility with Browsers and Assistive Technology</h3>
+                <p>
+                    AccessShop is designed to be compatible with the following assistive technologies:
+                </p>
+                <ul>
+                    <li>NVDA screen reader on Windows</li>
+                    <li>JAWS screen reader on Windows</li>
+                    <li>VoiceOver on macOS and iOS</li>
+                    <li>TalkBack on Android</li>
+                </ul>
+
+                <h3>Technical Specifications</h3>
+                <p>
+                    Accessibility of AccessShop relies on the following technologies to work with the particular
+                    combination of web browser and any assistive technologies or plugins installed on your computer:
+                </p>
+                <ul>
+                    <li>HTML</li>
+                    <li>WAI-ARIA</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+
+                <h3>Assessment Approach</h3>
+                <p>
+                    The accessibility of AccessShop was assessed by the following approaches:
+                </p>
+                <ul>
+                    <li>Self-evaluation</li>
+                    <li>Testing with screen readers</li>
+                    <li>Keyboard navigation verification</li>
+                    <li>Contrast checks using WCAG tools</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About AccessShop</h3>
+                <p>Making e-commerce accessible for everyone, regardless of ability.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="accessibility.html">Accessibility Statement</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="help.html">Help Center</a></li>
+                    <li><a href="shipping.html">Shipping Info</a></li>
+                    <li><a href="returns.html">Returns</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <address>
+                    <p>Email: <a href="mailto:support@accessshop.com">support@accessshop.com</a></p>
+                    <p>Phone: <a href="tel:+18005551234">1-800-555-1234</a></p>
+                </address>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AccessShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <style>
+        .accessibility-statement {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: var(--spacing-lg);
+            background: var(--bg-secondary);
+            border-radius: 16px;
+            border: 3px solid var(--border-color);
+        }
+
+        .statement-content h3 {
+            margin-top: var(--spacing-lg);
+            margin-bottom: var(--spacing-sm);
+            color: var(--primary-color);
+        }
+
+        .statement-content p,
+        .statement-content li {
+            margin-bottom: var(--spacing-sm);
+            line-height: 1.8;
+        }
+
+        .statement-content ul {
+            padding-left: var(--spacing-lg);
+            margin-bottom: var(--spacing-md);
+        }
+    </style>
+</body>
+
+</html>

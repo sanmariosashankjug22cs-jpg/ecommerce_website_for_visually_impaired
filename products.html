@@ -1,0 +1,381 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Browse our accessible product catalog with full screen reader support and keyboard navigation">
+    <title>Products - AccessShop</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div class="accessibility-panel" role="region" aria-label="Accessibility Controls">
+        <button id="toggle-contrast" class="control-btn" aria-label="Toggle high contrast mode">
+            <span aria-hidden="true">ðŸŒ“</span> High Contrast
+        </button>
+        <button id="increase-font" class="control-btn" aria-label="Increase font size">
+            <span aria-hidden="true">A+</span> Larger Text
+        </button>
+        <button id="decrease-font" class="control-btn" aria-label="Decrease font size">
+            <span aria-hidden="true">A-</span> Smaller Text
+        </button>
+        <button id="toggle-audio" class="control-btn" aria-label="Toggle audio feedback">
+            <span aria-hidden="true">ðŸ”Š</span> Audio Feedback
+        </button>
+        <button id="read-page" class="control-btn" aria-label="Read page content aloud">
+            <span aria-hidden="true">ðŸ“¢</span> Read Page
+        </button>
+    </div>
+
+    <div id="announcements" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <header role="banner">
+        <nav role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <h1 class="logo">
+                    <a href="index.html" aria-label="AccessShop Home">AccessShop</a>
+                </h1>
+                <ul class="nav-menu" role="menubar">
+                    <li role="none">
+                        <a href="index.html" role="menuitem" class="nav-link">
+                            <span aria-hidden="true">ðŸ </span> Home
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a href="products.html" role="menuitem" aria-current="page" class="nav-link active">
+                            <span aria-hidden="true">ðŸ›ï¸</span> Products
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a href="cart.html" role="menuitem" class="nav-link">
+                            <span aria-hidden="true">ðŸ›’</span> Cart <span id="cart-count" class="badge">0</span>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a href="account.html" role="menuitem" class="nav-link">
+                            <span aria-hidden="true">ðŸ‘¤</span> Account
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <section aria-labelledby="products-heading">
+            <h2 id="products-heading">Our Products</h2>
+
+            <!-- Filter Controls -->
+            <div class="filter-controls" role="region" aria-label="Product filters">
+                <label for="category-filter">
+                    <strong>Filter by Category:</strong>
+                </label>
+                <select id="category-filter" class="filter-select" aria-label="Select product category">
+                    <option value="all">All Products</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="accessories">Accessories</option>
+                    <option value="wearables">Wearables</option>
+                    <option value="audio">Audio</option>
+                </select>
+
+                <label for="sort-select">
+                    <strong>Sort by:</strong>
+                </label>
+                <select id="sort-select" class="filter-select" aria-label="Sort products">
+                    <option value="featured">Featured</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="rating">Highest Rated</option>
+                    <option value="name">Name: A to Z</option>
+                </select>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" role="list" id="products-container">
+                <!-- Product 1 -->
+                <article class="product-card" role="listitem" tabindex="0" data-category="audio" data-price="79.99"
+                    data-rating="4.5">
+                    <div class="product-image" role="img" aria-label="Wireless Bluetooth Headphones">
+                        <img src="https://via.placeholder.com/300x300/4A90E2/ffffff?text=Headphones"
+                            alt="Wireless Bluetooth Headphones" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Wireless Bluetooth Headphones</h3>
+                        <p class="product-description">Premium sound quality with active noise cancellation. 30-hour
+                            battery life and comfortable over-ear design.</p>
+                        <div class="product-price" aria-label="Price: 79 rupees and 99 paise">
+                            <span class="price">₹79.99</span>
+                        </div>
+                        <div class="product-rating" role="img" aria-label="Rated 4.5 out of 5 stars">
+                            <span aria-hidden="true">⭐⭐⭐⭐½</span>
+                            <span class="sr-only">4.5 stars</span>
+                        </div>
+                        <button class="btn btn-primary add-to-cart" data-product-id="1"
+                            data-product-name="Wireless Bluetooth Headphones" data-product-price="79.99"
+                            aria-label="Add Wireless Bluetooth Headphones to cart">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="product-card" role="listitem" tabindex="0" data-category="wearables" data-price="199.99"
+                    data-rating="4">
+                    <div class="product-image" role="img" aria-label="Smart Watch with fitness tracking">
+                        <img src="https://via.placeholder.com/300x300/50C878/ffffff?text=Smart+Watch"
+                            alt="Smart Watch with Fitness Tracking" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Smart Watch with Fitness Tracking</h3>
+                        <p class="product-description">Track your health and fitness with heart rate monitoring, GPS,
+                            and sleep tracking. Water resistant up to 50 meters.</p>
+                        <div class="product-price" aria-label="Price: 199 rupees and 99 paise">
+                            <span class="price">₹199.99</span>
+                        </div>
+                        <div class="product-rating" role="img" aria-label="Rated 4 out of 5 stars">
+                            <span aria-hidden="true">⭐⭐⭐⭐</span>
+                            <span class="sr-only">4 stars</span>
+                        </div>
+                        <button class="btn btn-primary add-to-cart" data-product-id="2"
+                            data-product-name="Smart Watch with Fitness Tracking" data-product-price="199.99"
+                            aria-label="Add Smart Watch to cart">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="product-card" role="listitem" tabindex="0" data-category="accessories"
+                    data-price="59.99" data-rating="5">
+                    <div class="product-image" role="img" aria-label="Ergonomic wireless keyboard">
+                        <img src="https://via.placeholder.com/300x300/FF6B6B/ffffff?text=Keyboard"
+                            alt="Ergonomic Wireless Keyboard" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Ergonomic Wireless Keyboard</h3>
+                        <p class="product-description">Comfortable typing experience with backlit keys, wireless
+                            connectivity, and long-lasting battery. Perfect for extended use.</p>
+                        <div class="product-price" aria-label="Price: 59 rupees and 99 paise">
+                            <span class="price">₹59.99</span>
+                        </div>
+                        <div class="product-rating" role="img" aria-label="Rated 5 out of 5 stars">
+                            <span aria-hidden="true">⭐⭐⭐⭐⭐</span>
+                            <span class="sr-only">5 stars</span>
+                        </div>
+                        <button class="btn btn-primary add-to-cart" data-product-id="3"
+                            data-product-name="Ergonomic Wireless Keyboard" data-product-price="59.99"
+                            aria-label="Add Ergonomic Wireless Keyboard to cart">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Product 4 -->
+                <article class="product-card" role="listitem" tabindex="0" data-category="accessories"
+                    data-price="39.99" data-rating="4.5">
+                    <div class="product-image" role="img" aria-label="Wireless mouse">
+                        <img src="https://via.placeholder.com/300x300/9B59B6/ffffff?text=Mouse"
+                            alt="Precision Wireless Mouse" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Precision Wireless Mouse</h3>
+                        <p class="product-description">High-precision optical sensor with adjustable DPI. Ergonomic
+                            design for comfortable all-day use.</p>
+                        <div class="product-price" aria-label="Price: 39 rupees and 99 paise">
+                            <span class="price">₹39.99</span>
+                        </div>
+                        <div class="product-rating" role="img" aria-label="Rated 4.5 out of 5 stars">
+                            <span aria-hidden="true">⭐⭐⭐⭐½</span>
+                            <span class="sr-only">4.5 stars</span>
+                        </div>
+                        <button class="btn btn-primary add-to-cart" data-product-id="4"
+                            data-product-name="Precision Wireless Mouse" data-product-price="39.99"
+                            aria-label="Add Precision Wireless Mouse to cart">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Product 5 -->
+                <article class="product-card" role="listitem" tabindex="0" data-category="electronics"
+                    data-price="299.99" data-rating="5">
+                    <div class="product-image" role="img" aria-label="Tablet computer">
+                        <img src="https://via.placeholder.com/300x300/3498DB/ffffff?text=Tablet" alt="10-inch Tablet"
+                            loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">10-inch HD Tablet</h3>
+                        <p class="product-description">Powerful tablet with high-resolution display, long battery life,
+                            and fast processor. Perfect for work and entertainment.</p>
+                        <div class="product-price" aria-label="Price: 299 rupees and 99 paise">
+                            <span class="price">₹299.99</span>
+                        </div>
+                        <div class="product-rating" role="img" aria-label="Rated 5 out of 5 stars">
+                            <span aria-hidden="true">⭐⭐⭐⭐⭐</span>
+                            <span class="sr-only">5 stars</span>
+                        </div>
+                        <button class="btn btn-primary add-to-cart" data-product-id="5"
+                            data-product-name="10-inch HD Tablet" data-product-price="299.99"
+                            aria-label="Add 10-inch HD Tablet to cart">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Product 6 -->
+                <article class="product-card" role="listitem" tabindex="0" data-category="audio" data-price="149.99"
+                    data-rating="4.5">
+                    <div class="product-image" role="img" aria-label="Bluetooth speaker">
+                        <img src="https://via.placeholder.com/300x300/E74C3C/ffffff?text=Speaker"
+                            alt="Portable Bluetooth Speaker" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Portable Bluetooth Speaker</h3>
+                        <p class="product-description">360-degree sound with deep bass. Waterproof design with 20-hour
+                            battery life. Perfect for outdoor adventures.</p>
+                        <div class="product-price" aria-label="Price: 149 rupees and 99 paise">
+                            <span class="price">₹149.99</span>
+                        </div>
+                        <div class="product-rating" role="img" aria-label="Rated 4.5 out of 5 stars">
+                            <span aria-hidden="true">⭐⭐⭐⭐½</span>
+                            <span class="sr-only">4.5 stars</span>
+                        </div>
+                        <button class="btn btn-primary add-to-cart" data-product-id="6"
+                            data-product-name="Portable Bluetooth Speaker" data-product-price="149.99"
+                            aria-label="Add Portable Bluetooth Speaker to cart">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Product 7 -->
+                <article class="product-card" role="listitem" tabindex="0" data-category="electronics"
+                    data-price="89.99" data-rating="4">
+                    <div class="product-image" role="img" aria-label="Webcam">
+                        <img src="https://via.placeholder.com/300x300/1ABC9C/ffffff?text=Webcam" alt="HD Webcam"
+                            loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">1080p HD Webcam</h3>
+                        <p class="product-description">Crystal clear video calls with auto-focus and built-in
+                            microphone. Perfect for remote work and streaming.</p>
+                        <div class="product-price" aria-label="Price: 89 rupees and 99 paise">
+                            <span class="price">₹89.99</span>
+                        </div>
+                        <div class="product-rating" role="img" aria-label="Rated 4 out of 5 stars">
+                            <span aria-hidden="true">⭐⭐⭐⭐</span>
+                            <span class="sr-only">4 stars</span>
+                        </div>
+                        <button class="btn btn-primary add-to-cart" data-product-id="7"
+                            data-product-name="1080p HD Webcam" data-product-price="89.99"
+                            aria-label="Add HD Webcam to cart">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Product 8 -->
+                <article class="product-card" role="listitem" tabindex="0" data-category="accessories"
+                    data-price="24.99" data-rating="4.5">
+                    <div class="product-image" role="img" aria-label="Phone stand">
+                        <img src="https://via.placeholder.com/300x300/F39C12/ffffff?text=Stand"
+                            alt="Adjustable Phone Stand" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Adjustable Phone Stand</h3>
+                        <p class="product-description">Sturdy aluminum stand with multiple viewing angles. Compatible
+                            with all smartphones and tablets.</p>
+                        <div class="product-price" aria-label="Price: 24 rupees and 99 paise">
+                            <span class="price">₹24.99</span>
+                        </div>
+                        <div class="product-rating" role="img" aria-label="Rated 4.5 out of 5 stars">
+                            <span aria-hidden="true">⭐⭐⭐⭐½</span>
+                            <span class="sr-only">4.5 stars</span>
+                        </div>
+                        <button class="btn btn-primary add-to-cart" data-product-id="8"
+                            data-product-name="Adjustable Phone Stand" data-product-price="24.99"
+                            aria-label="Add Adjustable Phone Stand to cart">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Product 9 -->
+                <article class="product-card" role="listitem" tabindex="0" data-category="audio" data-price="49.99"
+                    data-rating="5">
+                    <div class="product-image" role="img" aria-label="Wireless earbuds">
+                        <img src="https://via.placeholder.com/300x300/8E44AD/ffffff?text=Earbuds"
+                            alt="True Wireless Earbuds" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">True Wireless Earbuds</h3>
+                        <p class="product-description">Compact design with superior sound quality. Touch controls and
+                            charging case included. 24-hour total battery life.</p>
+                        <div class="product-price" aria-label="Price: 49 rupees and 99 paise">
+                            <span class="price">₹49.99</span>
+                        </div>
+                        <div class="product-rating" role="img" aria-label="Rated 5 out of 5 stars">
+                            <span aria-hidden="true">⭐⭐⭐⭐⭐</span>
+                            <span class="sr-only">5 stars</span>
+                        </div>
+                        <button class="btn btn-primary add-to-cart" data-product-id="9"
+                            data-product-name="True Wireless Earbuds" data-product-price="49.99"
+                            aria-label="Add True Wireless Earbuds to cart">
+                            Add to Cart
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About AccessShop</h3>
+                <p>Making e-commerce accessible for everyone, regardless of ability.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="accessibility.html">Accessibility Statement</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="help.html">Help Center</a></li>
+                    <li><a href="shipping.html">Shipping Info</a></li>
+                    <li><a href="returns.html">Returns</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <address>
+                    <p>Email: <a href="mailto:support@accessshop.com">support@accessshop.com</a></p>
+                    <p>Phone: <a href="tel:+18005551234">1-800-555-1234</a></p>
+                    <p>Available 24/7</p>
+                </address>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AccessShop. All rights reserved. | <a href="privacy.html">Privacy Policy</a> | <a
+                    href="terms.html">Terms of Service</a></p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="products.js"></script>
+</body>
+
+</html>

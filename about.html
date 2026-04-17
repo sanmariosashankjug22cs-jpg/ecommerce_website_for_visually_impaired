@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="About AccessShop - Our story and mission to make online shopping inclusive for everyone.">
+    <title>About Us - AccessShop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div class="accessibility-panel" role="region" aria-label="Accessibility Controls">
+        <button id="toggle-contrast" class="control-btn" aria-label="Toggle high contrast mode">
+            <span aria-hidden="true">🌓</span> High Contrast
+        </button>
+        <button id="increase-font" class="control-btn" aria-label="Increase font size">
+            <span aria-hidden="true">A+</span> Larger Text
+        </button>
+        <button id="decrease-font" class="control-btn" aria-label="Decrease font size">
+            <span aria-hidden="true">A-</span> Smaller Text
+        </button>
+        <button id="toggle-audio" class="control-btn" aria-label="Toggle audio feedback">
+            <span aria-hidden="true">🔊</span> Audio Feedback
+        </button>
+        <button id="read-page" class="control-btn" aria-label="Read page content aloud">
+            <span aria-hidden="true">📢</span> Read Page
+        </button>
+    </div>
+
+    <div id="announcements" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <header role="banner">
+        <nav role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <h1 class="logo">
+                    <a href="index.html" aria-label="AccessShop Home">AccessShop</a>
+                </h1>
+                <ul class="nav-menu" role="menubar">
+                    <li role="none">
+                        <a href="index.html" role="menuitem" class="nav-link">
+                            <span aria-hidden="true">🏠</span> Home
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a href="products.html" role="menuitem" class="nav-link">
+                            <span aria-hidden="true">🛍️</span> Products
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a href="cart.html" role="menuitem" class="nav-link">
+                            <span aria-hidden="true">🛒</span> Cart <span id="cart-count" class="badge">0</span>
+                        </a>
+                    </li>
+                    <li role="none">
+                        <a href="account.html" role="menuitem" class="nav-link">
+                            <span aria-hidden="true">👤</span> Account
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- About Hero Section -->
+    <section class="about-hero" aria-labelledby="about-hero-title">
+        <div class="container">
+            <div class="about-hero-content">
+                <h2 id="about-hero-title" class="about-title">Empowering <span class="gradient-text">Every
+                        Connection</span> Since 2026</h2>
+                <p class="about-subtitle">We are on a journey to redefine e-commerce by building a world where
+                    accessibility is the core foundation, not an afterthought.</p>
+            </div>
+        </div>
+    </section>
+
+    <main id="main-content" role="main">
+        <!-- Our Story -->
+        <section class="story-section" aria-labelledby="story-heading">
+            <div class="story-grid">
+                <div class="story-content">
+                    <h2 id="story-heading" class="section-title">Our Story</h2>
+                    <div class="story-text">
+                        <p class="lead">AccessShop was born from a simple belief: the digital world should be open to
+                            everyone, regardless of their physical or visual abilities.</p>
+                        <p>What started as a response to the lack of inclusive shopping platforms has grown into a
+                            mission-driven community. We realized that existing solutions were often clunky, automated
+                            overlays that didn't truly serve the needs of visually impaired users.</p>
+                        <p>We spent months working directly with members of the community to understand the pain points
+                            of online shopping. Today, we're proud to provide a platform built from the ground up using
+                            semantic HTML and clean ARIA patterns, ensuring a seamless experience for every user.</p>
+                    </div>
+                </div>
+                <div class="story-image">
+                    <img src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?q=80&w=1469&auto=format&fit=crop"
+                        alt="A person with visual impairment using a computer with a screen reader" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Core Values -->
+        <section class="values-section" aria-labelledby="values-heading">
+            <div class="section-header">
+                <h2 id="values-heading" class="section-title">Our Core Values</h2>
+                <p class="section-description">The principles that guide our commitment to inclusion.</p>
+            </div>
+            <div class="values-grid">
+                <article class="value-card" tabindex="0">
+                    <div class="value-card-header">
+                        <div class="value-icon" aria-hidden="true">🎨</div>
+                        <h3 class="value-title">Visual Flexibility</h3>
+                    </div>
+                    <p class="value-description">We provide robust controls for high contrast, brightness, and text
+                        scaling up to 200%, ensuring content is always readable.</p>
+                </article>
+                <article class="value-card" tabindex="0">
+                    <div class="value-card-header">
+                        <div class="value-icon" aria-hidden="true">🔊</div>
+                        <h3 class="value-title">Designed for Audio</h3>
+                    </div>
+                    <p class="value-description">Our site is meticulously optimized for screen readers like NVDA, JAWS,
+                        and VoiceOver, offering a natural and efficient browsing experience.</p>
+                </article>
+                <article class="value-card" tabindex="0">
+                    <div class="value-card-header">
+                        <div class="value-icon" aria-hidden="true">💬</div>
+                        <h3 class="value-title">Community Driven</h3>
+                    </div>
+                    <p class="value-description">We listen to our users and continuously evolve based on direct feedback
+                        from the visually impaired community we serve.</p>
+                </article>
+                <article class="value-card" tabindex="0">
+                    <div class="value-card-header">
+                        <div class="value-icon" aria-hidden="true">💎</div>
+                        <h3 class="value-title">Premium Quality</h3>
+                    </div>
+                    <p class="value-description">Inclusion doesn't mean sacrificing aesthetics. We believe everyone
+                        deserves a beautiful, modern, and high-performance shopping experience.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Impact Section -->
+        <section class="impact-section" aria-labelledby="impact-heading">
+            <h2 id="impact-heading" class="section-title">Our Impact</h2>
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-number">100%</div>
+                    <div class="impact-label">WCAG Compliant</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-number">5K+</div>
+                    <div class="impact-label">Happy Users</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-number">24/7</div>
+                    <div class="impact-label">Audio Support</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-number">50+</div>
+                    <div class="impact-label">Product Categories</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Experience Inclusive Shopping?</h2>
+                <p class="cta-description">Join our community and discover a world of products designed for you.</p>
+                <a href="products.html" class="btn btn-primary btn-large">Browse Products</a>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About AccessShop</h3>
+                <p>Making e-commerce accessible for everyone, regardless of ability.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="accessibility.html">Accessibility Statement</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AccessShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+
+    <style>
+        /* About Hero */
+        .about-hero {
+            padding: var(--spacing-xl) 0;
+            background: radial-gradient(circle at 50% 50%, rgba(102, 126, 234, 0.1) 0%, transparent 70%);
+            text-align: center;
+        }
+
+        .about-title {
+            font-size: 3.5rem;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .about-subtitle {
+            font-size: 1.5rem;
+            color: var(--text-secondary);
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* Story Section */
+        .story-section {
+            padding: var(--spacing-xl) 0;
+        }
+
+        .story-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: var(--spacing-xl);
+            align-items: center;
+        }
+
+        .story-text p {
+            margin-bottom: var(--spacing-md);
+            line-height: 1.8;
+            color: var(--text-secondary);
+        }
+
+        .story-text .lead {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .story-image {
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            border: 4px solid var(--border-color);
+        }
+
+        .story-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Core Values */
+        .values-section {
+            padding: var(--spacing-xl) 0;
+            background: var(--bg-secondary);
+            border-radius: 32px;
+            margin: var(--spacing-xl) 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .section-description {
+            color: var(--text-secondary);
+            font-size: 1.2rem;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--spacing-lg);
+            padding: 0 var(--spacing-lg);
+        }
+
+        .value-card {
+            background: var(--bg-primary);
+            padding: var(--spacing-lg);
+            border-radius: 20px;
+            border: 3px solid var(--border-color);
+            transition: all 0.3s ease;
+        }
+
+        .value-card:hover,
+        .value-card:focus {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary-color);
+        }
+
+        .value-card-header {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .value-icon {
+            font-size: 2.5rem;
+            background: var(--bg-secondary);
+            width: 64px;
+            height: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+        }
+
+        .value-title {
+            font-size: 1.4rem;
+            color: var(--text-primary);
+        }
+
+        .value-description {
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        /* Impact Section */
+        .impact-section {
+            padding: var(--spacing-xl) 0;
+            text-align: center;
+        }
+
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-lg);
+            margin-top: var(--spacing-lg);
+        }
+
+        .impact-card {
+            padding: var(--spacing-lg);
+            background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+            border-radius: 20px;
+            border: 2px solid var(--border-color);
+        }
+
+        .impact-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .impact-label {
+            font-weight: 700;
+            color: var(--text-primary);
+            font-size: 1.1rem;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: var(--spacing-xl);
+            border-radius: 24px;
+            text-align: center;
+            margin-top: var(--spacing-xl);
+        }
+
+        .cta-title {
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-md);
+            color: white;
+        }
+
+        .cta-description {
+            font-size: 1.25rem;
+            margin-bottom: var(--spacing-lg);
+            opacity: 0.9;
+        }
+
+        .cta-section .btn-primary {
+            background: white;
+            color: var(--primary-color);
+            border-color: white;
+        }
+
+        .cta-section .btn-primary:hover {
+            background: rgba(255, 255, 255, 0.9);
+            color: var(--primary-hover);
+        }
+
+        /* Responsive Improvements */
+        @media (max-width: 992px) {
+            .story-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .story-image {
+                order: -1;
+            }
+
+            .about-title {
+                font-size: 2.5rem;
+            }
+        }
+
+        /* High Contrast Support Overrides */
+        body.high-contrast .gradient-text {
+            background: none;
+            -webkit-text-fill-color: var(--primary-color);
+            color: var(--primary-color);
+        }
+
+        body.high-contrast .cta-section {
+            background: var(--bg-dark);
+            border: 4px solid var(--primary-color);
+        }
+
+        body.high-contrast .value-icon {
+            background: var(--bg-dark);
+            border: 1px solid var(--border-color);
+        }
+    </style>
+</body>
+
+</html>
